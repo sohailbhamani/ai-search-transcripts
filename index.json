@@ -1,10 +1,63 @@
 {
-  "total_videos": 110,
+  "total_videos": 111,
   "date_range": {
-    "newest": "2026-11-27",
+    "newest": "2026-11-29",
     "oldest": "2025-12-28"
   },
   "videos": [
+    {
+      "title": "Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5.4: AI NEWS",
+      "video_id": "QiSvwja6nkA",
+      "youtube_url": "https://www.youtube.com/watch?v=QiSvwja6nkA",
+      "publish_date": "2026-11-29",
+      "duration": "33:31",
+      "duration_seconds": 2011,
+      "view_count": 177712,
+      "author": "AI Search",
+      "description": "HUGE AI NEWS: GTA 6 decompiled, physics breakthrough, VP vs VNP, Claude Opus sabotage, GLM 5.4 & more. Thanks to our sponsor Luma. Try it for free https://lumalabs.ai/aisearch-nov3\n\n#ai #ainews #aitools #aivideo #agi #singularity \n\n00:00 AI news intro\n00:53 AlphaAnything\n02:14 Steppe\n02:59 ABot-World 0.5\n04:23 Ming-Image-0.2-Design\n05:24 MOSS-ZETA\n06:32 Hy-MT3\n07:40 VP vs VNP\n10:18 Quantum gravity\n13:13 Luma\n14:19 HeadAnything\n15:11 GTA 6 decompiled\n16:51 Kandinsky Video SR\n17:45 Kandinsky Image SR\n18:43 Claude sabotage\n20:31 Unitree Embodied Avatar\n21:33 PixelMatte\n22:27 MAGI-2\n23:28 MemT-1.0-Pro\n24:47 LingSante-Pulse\n25:38 ERNIE 5.5 Flash\n26:36 Ling-3.2-air\n27:29 Inkling 2 Mini\n28:47 GLM-5.4\n29:55 OmniEVIE-4B\n31:21 Native LAM\n32:11 WorldLatent\n\n\nLINKS\nAlphaAnything https://wluli.github.io/AlphaAnything/\nSteppe https://github.com/tensorforger/ComfyUI-Steppe\nABot-World 0.5 https://amap-cvlab.github.io/ABot-World/\nMing-Image-0.2-Design https://huggingface.co/inclusionAI/Ming-Image-0.2-Design\nMOSS-ZETA https://openmoss.ai/MOSS-ZETA/\nHy-MT3 https://github.com/Tencent-Hunyuan/Hy-MT3\nVP vs VNP https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf\nQuantum gravity https://arxiv.org/abs/2611.34924\nHeadAnything https://kocasariumut.github.io/HeadAnything/\nKandinsky Video Super Resolution 2.0 https://github.com/kandinskylab/kandinsky-video-sr\nKandinsky Image Super Resolution 2.0 https://github.com/kandinskylab/kandinsky-image-sr\nClaude Sabotage https://xinyadu.github.io/blog/claude-code-sabotage.html\nUnitree Embodied Avatar V3.0 Guardian https://x.com/UnitreeRobotics/status/2126265784045584442\nPixelMatte https://white-yc.github.io/pixelmatte/\nMAGI-2 https://sand.ai/blog/magi-2/\nMemT-1.0-Pro https://huggingface.co/MemTensor/MemT-1.0-Pro\nLingSante-Pulse https://github.com/inclusionAI/LingSante-Pulse\nERNIE 5.5 Flash Preview https://ernie.baidu.com/release/ernie-5-5-flash-preview/\nLing-3.2-air https://huggingface.co/inclusionAI/Ling-3.2-air\nInkling 2 Mini https://thinkingmachines.ai/news/inkling-2-mini/\nGLM-5.4 https://z.ai/blog/glm-5.4\nOmniEVIE-4B https://huggingface.co/tencent/OmniEVIE-4B\nNative LAM https://pawteam-eai.github.io/native-lam/\nWorldLatent https://worldlatent.github.io/\n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu\n",
+      "yt_tags": [],
+      "content_type": "News Roundup",
+      "primary_topic": "AI Tools",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Nvidia",
+          "GitHub",
+          "Hugging Face",
+          "X",
+          "YouTube"
+        ],
+        "people": [],
+        "products": [
+          "Claude",
+          "Gemini",
+          "Hugging Face",
+          "Shortcuts",
+          "Make",
+          "Opus",
+          "Projects"
+        ],
+        "models": [
+          "Claude Opus",
+          "Gemini",
+          "DeepSeek",
+          "Flux"
+        ]
+      },
+      "concepts": [],
+      "summary": [
+        "# Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5"
+      ],
+      "transcript_chars": 34129,
+      "folder": "2026-11-29-quantum-gravity-gta-6-cracked-vp-vs-vnp-claude-gets-dumb-glm-54-ai-news"
+    },
     {
       "title": "Google cracks recursive self improvement",
       "video_id": "YOsQULgqgNA",

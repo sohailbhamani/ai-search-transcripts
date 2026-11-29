@@ -1,7 +1,8 @@
 # Tutorials
 
-Episodes discussing **Tutorials** (91 episodes):
+Episodes discussing **Tutorials** (92 episodes):
 
+- [Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5.4: AI NEWS](../episodes/2026-11-29-quantum-gravity-gta-6-cracked-vp-vs-vnp-claude-gets-dumb-glm-54-ai-news/transcript.md) (2026-11-29)
 - [Google cracks recursive self improvement](../episodes/2026-11-27-google-cracks-recursive-self-improvement/transcript.md) (2026-11-27)
 - [Riemann solved, unforced Navier-Stokes, realtime waifus, new GPT, Gemini Neon: AI NEWS](../episodes/2026-11-22-riemann-solved-unforced-navier-stokes-realtime-waifus-new-gpt-gemini-neon-ai-new/transcript.md) (2026-11-22)
 - [Gemini 4 Neon is ON FIRE!](../episodes/2026-11-20-gemini-4-neon-is-on-fire/transcript.md) (2026-11-20)
