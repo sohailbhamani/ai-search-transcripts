@@ -1,7 +1,8 @@
 # Projects
 
-Episodes discussing **Projects** (30 episodes):
+Episodes discussing **Projects** (31 episodes):
 
+- [New AI breakthrough changes everything (Plato’s Key)](../episodes/2026-12-02-new-ai-breakthrough-changes-everything-platos-key/transcript.md) (2026-12-02)
 - [Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5.4: AI NEWS](../episodes/2026-11-29-quantum-gravity-gta-6-cracked-vp-vs-vnp-claude-gets-dumb-glm-54-ai-news/transcript.md) (2026-11-29)
 - [GPT 6.2 Astra is out!](../episodes/2026-11-19-gpt-62-astra-is-out/transcript.md) (2026-11-19)
 - [Gemini 4 Carbon, Alpha Genome 2, realtime voices, new TTS, ACE Music, Seedream 5.5: AI NEWS](../episodes/2026-11-15-gemini-4-carbon-alpha-genome-2-realtime-voices-new-tts-ace-music-seedream-55-ai/transcript.md) (2026-11-15)

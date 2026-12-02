@@ -1,10 +1,54 @@
 {
-  "total_videos": 111,
+  "total_videos": 112,
   "date_range": {
-    "newest": "2026-11-29",
+    "newest": "2026-12-02",
     "oldest": "2025-12-28"
   },
   "videos": [
+    {
+      "title": "New AI breakthrough changes everything (Plato\u2019s Key)",
+      "video_id": "aeN8TrR-kdw",
+      "youtube_url": "https://www.youtube.com/watch?v=aeN8TrR-kdw",
+      "publish_date": "2026-12-02",
+      "duration": "17:31",
+      "duration_seconds": 1051,
+      "view_count": 172583,
+      "author": "AI Search",
+      "description": "Plato\u2019s Key review. AI models and the Platonic representation hypothesis. Thanks to our sponsor Higgsfield. Try it for free https://higgsfield.ai/ab/qdxkbm\n\n#ai #ainews #airesearch #llm #agi #singularity\n\nhttps://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\nhttps://arxiv.org/html/2611.33304v1\n\n0:00 Plato\u2019s Key intro\n1:00 Platonic representation\n2:26 How AI retrieves info\n3:46 Swapping thoughts\n5:47 Generalizability\n7:48 Higgsfield MCP\n9:00 More complex translation\n10:00 Chaining thoughts\n11:06 Image models \n11:54 Dark memories\n13:51 Neuralese\n14:50 Redundancy and distillation\n15:55 Intelligence plateau\n16:15 Unlocking the black box\n17:03 Subjective concepts\n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu\n",
+      "yt_tags": [],
+      "content_type": "Framework",
+      "primary_topic": "AI Strategy",
+      "difficulty": "Advanced",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [],
+        "people": [],
+        "products": [
+          "ChatGPT",
+          "Claude",
+          "Claude Code",
+          "Shortcuts",
+          "Make",
+          "MCP",
+          "Projects",
+          "Nano Banana"
+        ],
+        "models": [
+          "Llama",
+          "DeepSeek"
+        ]
+      },
+      "concepts": [],
+      "summary": [
+        "# New AI breakthrough changes everything (Plato\u2019s Key)\nThis is one of the biggest AI breakthroughs this year"
+      ],
+      "transcript_chars": 18370,
+      "folder": "2026-12-02-new-ai-breakthrough-changes-everything-platos-key"
+    },
     {
       "title": "Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5.4: AI NEWS",
       "video_id": "QiSvwja6nkA",

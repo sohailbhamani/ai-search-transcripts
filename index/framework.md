@@ -1,7 +1,8 @@
 # Framework
 
-Episodes discussing **Framework** (16 episodes):
+Episodes discussing **Framework** (17 episodes):
 
+- [New AI breakthrough changes everything (Plato’s Key)](../episodes/2026-12-02-new-ai-breakthrough-changes-everything-platos-key/transcript.md) (2026-12-02)
 - [Google cracks recursive self improvement](../episodes/2026-11-27-google-cracks-recursive-self-improvement/transcript.md) (2026-11-27)
 - [Deepseek strikes again](../episodes/2026-10-23-deepseek-strikes-again/transcript.md) (2026-10-23)
 - [OpenAI hacked, Jev, Google’s RSI, Qwen 3.8 Omni, Bonsai 2, new Gemini Live: AI NEWS](../episodes/2026-09-20-openai-hacked-jev-googles-rsi-qwen-38-omni-bonsai-2-new-gemini-live-ai-news/transcript.md) (2026-09-20)
