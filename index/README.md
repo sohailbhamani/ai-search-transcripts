@@ -4,14 +4,14 @@ Index of 112 episodes across 88 topics.
 
 ## Topics
 
-- [Frameworks](frameworks.md) (109 episodes)
 - [Make](make.md) (109 episodes)
+- [Frameworks](frameworks.md) (109 episodes)
 - [Youtube](youtube.md) (98 episodes)
 - [Tutorials](tutorials.md) (92 episodes)
 - [Prompting](prompting.md) (88 episodes)
 - [Ai News](ai-news.md) (85 episodes)
-- [Coding](coding.md) (80 episodes)
 - [Gemini](gemini.md) (80 episodes)
+- [Coding](coding.md) (80 episodes)
 - [Github](github.md) (74 episodes)
 - [Claude](claude.md) (73 episodes)
 - [Google](google.md) (69 episodes)
