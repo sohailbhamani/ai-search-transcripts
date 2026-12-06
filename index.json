@@ -1,10 +1,65 @@
 {
-  "total_videos": 112,
+  "total_videos": 113,
   "date_range": {
-    "newest": "2026-12-02",
+    "newest": "2026-12-06",
     "oldest": "2025-12-28"
   },
   "videos": [
+    {
+      "title": "Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS",
+      "video_id": "QuMcMALeG8I",
+      "youtube_url": "https://www.youtube.com/watch?v=QuMcMALeG8I",
+      "publish_date": "2026-12-06",
+      "duration": "37:34",
+      "duration_seconds": 2254,
+      "view_count": 125984,
+      "author": "AI Search",
+      "description": "HUGE AI NEWS: Minimax M4, RSA encryption cracked, OpenAI math breakthrough, Qwen 4 35B, SeedAudio 1.5, Hy3D 3.6 & more. Thanks to our sponsor Higgsfield. Try it for free https://higgsfield.ai/ab/ogythh\n\n#ai #ainews #aitools #aivideo #agi #singularity \n\n00:00 AI news intro\n00:53 Unlimited SVG\n01:52 BEN3\n02:40 AnyStitch\n03:38 LightNav 0.5\n05:06 RefocusCraft\n05:56 MiniMax M4\n08:02 OLMicro\n09:05 Molmo 3\n09:58 VisionPsy2\n10:54 Post-quantum cryptography\n14:04 Exotic Four-Spheres\n15:49 Higgsfield\n17:02 SeedAudio 1.5\n19:10 FLUX 3.1\n20:26 Step 5\n21:22 Amazon Ergo\n22:52 Sana Video 2.5\n23:33 VelvetVoice\n24:41 HY3D 3.6\n25:16 Mesh to Remember\n26:13 Holosoma Tracker\n27:13 FiatLux\n27:55 Gemini 4 Live / Live Translate\n30:02 Higgs TTS 3.1\n31:05 MAI-Transcribe 2.5\n31:48 Qwen4-35B-A3B\n32:33 Synchro\n33:33 Haru\n35:21 Entity3R\n36:22 TACO-Zero\n\n\nUnlimited SVG https://unlimited-svg.github.io/\nBEN3 https://backgrounderase.com/research/ben3\nAnyStitch https://cecret3350.github.io/AnyStitch/\nLightNav 0.5 https://www.lightorigins.com/en/blog/lightnav-0.5\nRefocusCraft https://generativeintelligence-hitsz.github.io/RefocusCraft/\nMiniMax M4 https://www.minimax.io/blog/m4\nOLMicro https://github.com/allenai/olmicro\nMolmo 3 https://allenai.org/blog/molmo3\nVisionPsy2 https://huggingface.co/blog/qvac/visionpsy2-blog\nPost-quantum cryptography https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\nOpenAI Math \u2014 Exotic Four-Spheres https://github.com/openai/math/blob/main/history.md\nSeedAudio 1.5 https://seed.bytedance.com/en/seedaudio1_5\nFLUX 3.1 https://bfl.ai/blog/flux-3-1\nStep 5 https://www.stepfun.com/step-5\nAmazon Ergo https://www.aboutamazon.com/amazon-ergo\nSana Video 2.5 https://nvlabs.github.io/Sana/Video25/\nVelvetVoice https://github.com/ysharma3501/VelvetVoice\nHY3D 3.6 https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/\nMesh to Remember https://research.nvidia.com/labs/sil/projects/m2r/\nHolosoma Tracker https://amazon-far.github.io/holosoma-tracker/\nFiatLux https://jasongzy.github.io/FiatLux/\nGemini 4 Live / Live Translate https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\nHiggs TTS 3.1 https://www.boson.ai/blog/higgs-tts-3-1\nMAI-Transcribe 2.5 https://microsoft.ai/news/mai-transcribe-2-5/\nQwen4-35B-A3B https://huggingface.co/Qwen/Qwen4-35B-A3B\nSynchro https://synchro-world-model.github.io/\nHaru https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview\nEntity3R https://liujf1226.github.io/Entity3R/\nTACO-Zero https://kaist-viclab.github.io/taco-zero-site/ \n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu\n",
+      "yt_tags": [],
+      "content_type": "News Roundup",
+      "primary_topic": "AI News",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Google",
+          "Microsoft",
+          "Amazon",
+          "Nvidia",
+          "GitHub",
+          "Hugging Face",
+          "X",
+          "YouTube"
+        ],
+        "people": [],
+        "products": [
+          "Claude",
+          "Gemini",
+          "Hugging Face",
+          "Make",
+          "Operator",
+          "Projects"
+        ],
+        "models": [
+          "Gemini",
+          "Qwen",
+          "DeepSeek",
+          "Flux"
+        ]
+      },
+      "concepts": [],
+      "summary": [
+        "# Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS\nAI never sleeps, and this week has been absolutely insane"
+      ],
+      "transcript_chars": 37082,
+      "folder": "2026-12-06-cryptography-crisis-exotic-spheres-minimax-m4-qwen4-35b-gemini-4-live-ai-news"
+    },
     {
       "title": "New AI breakthrough changes everything (Plato\u2019s Key)",
       "video_id": "aeN8TrR-kdw",
