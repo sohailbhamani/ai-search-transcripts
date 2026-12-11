@@ -1,7 +1,8 @@
 # Career
 
-Episodes discussing **Career** (14 episodes):
+Episodes discussing **Career** (15 episodes):
 
+- [New FREE local "Nanobanana" is here. 4K + precise editing](../episodes/2026-12-11-new-free-local-nanobanana-is-here-4k-precise-editing/transcript.md) (2026-12-11)
 - [Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS](../episodes/2026-12-06-cryptography-crisis-exotic-spheres-minimax-m4-qwen4-35b-gemini-4-live-ai-news/transcript.md) (2026-12-06)
 - [The AI unlock has begun](../episodes/2026-10-06-the-ai-unlock-has-begun/transcript.md) (2026-10-06)
 - [Finally! New best local AI image editor is here](../episodes/2026-09-22-finally-new-best-local-ai-image-editor-is-here/transcript.md) (2026-09-22)

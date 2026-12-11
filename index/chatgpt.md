@@ -1,7 +1,8 @@
 # Chatgpt
 
-Episodes discussing **Chatgpt** (24 episodes):
+Episodes discussing **Chatgpt** (25 episodes):
 
+- [New FREE local "Nanobanana" is here. 4K + precise editing](../episodes/2026-12-11-new-free-local-nanobanana-is-here-4k-precise-editing/transcript.md) (2026-12-11)
 - [New AI breakthrough changes everything (Plato’s Key)](../episodes/2026-12-02-new-ai-breakthrough-changes-everything-platos-key/transcript.md) (2026-12-02)
 - [New AI enzymes, 700+ math breakthroughs, AI for DNA mutations, room temp semiconductors: AI NEWS](../episodes/2026-10-11-new-ai-enzymes-700-math-breakthroughs-ai-for-dna-mutations-room-temp-semiconduct/transcript.md) (2026-10-11)
 - [Gemini 4, GPT 6.1, Dots, Claude Sonnet 5.5, Ideogram 4.5, Flux 3: AI NEWS](../episodes/2026-10-04-gemini-4-gpt-61-dots-claude-sonnet-55-ideogram-45-flux-3-ai-news/transcript.md) (2026-10-04)

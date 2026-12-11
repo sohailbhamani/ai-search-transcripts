@@ -1,10 +1,63 @@
 {
-  "total_videos": 113,
+  "total_videos": 114,
   "date_range": {
-    "newest": "2026-12-06",
+    "newest": "2026-12-11",
     "oldest": "2025-12-28"
   },
   "videos": [
+    {
+      "title": "New FREE local \"Nanobanana\" is here. 4K + precise editing",
+      "video_id": "UceVAUQfJmU",
+      "youtube_url": "https://www.youtube.com/watch?v=UceVAUQfJmU",
+      "publish_date": "2026-12-11",
+      "duration": "18:53",
+      "duration_seconds": 1133,
+      "view_count": 155617,
+      "author": "AI Search",
+      "description": "Ideogram 4.6 dev review & tutorial. How to use Ideogram 4.6 in ComfyUI. Free offline image generator & editor. Thanks to our sponsor Abacus AI. Try their ChatLLM platform here: http://chatllm.abacus.ai/?token=aisearch\n\nIdeogram for ComfyUI https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy\nGGUFs https://huggingface.co/Abiray/Ideogram-4.6-dev-GGUF\n\nAlso see\nComfyUI tutorial: https://youtu.be/g74Cq9Ip2ik\nMOSS image tutorial: https://youtu.be/cUeZMUGCxrw \nKrea2 tutorial: https://x.com/aisearchio/status/2075660074308313598\nIdeogram4 tutorial: https://youtu.be/OA4gchz1Zcs\nFlux Klein tutorial: https://youtu.be/2OrOufa3eoc\n\n\n00:00 Ideogram 4.6 dev\n01:40 Knowledge test\n02:31 Ideogram 4.6 vs Krea 2\n04:47 Image editing tests\n06:50 How to install\n07:34 ChatLLM\n09:21 Downloading the models\n11:44 Text to image\n13:13 Image edit\n14:55 Multi reference\n16:32 For lower vram\n\n\n#ai #aiart #imagegenerator #aitools #singularity #agi\n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu\n",
+      "yt_tags": [],
+      "content_type": "Tutorial",
+      "primary_topic": "AI Strategy",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers",
+        "Founders"
+      ],
+      "entities": {
+        "companies": [
+          "Google",
+          "Hugging Face",
+          "X",
+          "YouTube",
+          "Midjourney"
+        ],
+        "people": [],
+        "products": [
+          "ChatGPT",
+          "Claude",
+          "Gemini",
+          "Midjourney",
+          "Hugging Face",
+          "Make",
+          "Opus",
+          "Nano Banana",
+          "Canvas"
+        ],
+        "models": [
+          "Gemini",
+          "DeepSeek",
+          "Flux"
+        ]
+      },
+      "concepts": [],
+      "summary": [
+        "4K + precise editing\nFolks, we have a new open image generator and editor"
+      ],
+      "transcript_chars": 20797,
+      "folder": "2026-12-11-new-free-local-nanobanana-is-here-4k-precise-editing"
+    },
     {
       "title": "Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS",
       "video_id": "QuMcMALeG8I",
