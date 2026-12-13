@@ -1,10 +1,68 @@
 {
-  "total_videos": 114,
+  "total_videos": 115,
   "date_range": {
-    "newest": "2026-12-11",
+    "newest": "2026-12-13",
     "oldest": "2025-12-28"
   },
   "videos": [
+    {
+      "title": "GPT 6.3 Astra, HappyWan, Nano Banana 3, Vidu S3, ACE Music: AI NEWS",
+      "video_id": "8lfNEwiC9z0",
+      "youtube_url": "https://www.youtube.com/watch?v=8lfNEwiC9z0",
+      "publish_date": "2026-12-13",
+      "duration": "39:04",
+      "duration_seconds": 2344,
+      "view_count": 208910,
+      "author": "AI Search",
+      "description": "HUGE AI NEWS: Minimax M4, RSA encryption cracked, OpenAI math breakthrough, Qwen 4 35B, SeedAudio 1.5, Hy3D 3.6 & more. Thanks to our sponsor Higgsfield. Try it for free https://higgsfield.ai/ab/xpdega\n#ai #ainews #aitools #aivideo #agi #singularity \n\n00:00 AI news intro\n01:08 Magenta RealTime 3\n03:08 Neural Deformable Optimizer\n04:08 Nano Banana 3\n05:14 USD Craft V2\n06:30 AlphaFold Kinome\n08:02 MFlashKV\n09:30 MiniMax Sparse Attention 2\n10:32 GPT-6.3 Astra\n12:33 Vidu Stream\n13:50 HappyWan\n14:46 Game-Anything\n15:31 Higgsfield\n16:55 SenseNova Realita\n18:14 ACE Music V1 Flash\n19:36 Nanbeige4.3-3B\n20:27 Gemini Transcribe 1 and Transcribe Live 1\n21:40 MuscleMan\n22:25 Engine AI humanoid robot\n22:55 Unitree Robot Skills\n24:02 Levent math breakthrough\n25:43 Formal Papers\n26:57 HY-Math\n28:12 Ref Renderer\n29:10 Kandinsky World Model 1.5\n30:23 Theta\n31:38 Ideogram 4.6 Dev\n32:03 GeoStitch\n32:57 Claude Duet\n33:53 Muse Ember 1.1\n34:35 SOV-Omni-1-Mini\n36:07 CodeV\n37:07 FLUX 3.1 Video\n37:44 Generate, Track, Match\n\nMagenta RealTime 3 https://magenta.withgoogle.com/mrt3\nNeural Deformable Optimizer https://zhoujingyu.com/nedo/\nNano Banana 3 https://deepmind.google/models/nano-banana/nano-banana-3/\nUSD Craft V2 https://nvlabs.github.io/USDCraft/v2/\nAlphaFold Kinome https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/\nMFlashKV https://www.minimax.io/blog/mflashkv-open\nMiniMax Sparse Attention 2 https://github.com/MiniMax-AI/MSA/tree/nv_dev#msa-v2\nGPT-6.3 Astra https://openai.com/index/introducing-gpt-6-3-astra/\nVidu Stream https://www.vidu.com/vidu-stream\nHappyWan https://www.happywan.com/\nGame-Anything https://github.com/HKUDS/Game-Anything\nSenseNova Realita https://www.sensenova.ai/realita\nACE Music V1 Flash https://acemusic.ai/acemusic-v1-flash/\nNanbeige4.3-3B https://huggingface.co/Nanbeige/Nanbeige4.3-3B\nGemini Transcribe 1 and Transcribe Live 1 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\nMuscleMan https://x.com/OptimusMXS/status/2130810880568758487\nEngine AI humanoid robot https://x.com/SmokeAwayyy/status/2130954197541794174\nUnitree Robot Skills https://github.com/unitreerobotics/unitree_robotskills\nLevent math breakthrough https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/\nFormal Papers https://github.com/google-deepmind/formal-papers\nHY-Math https://hy.tencent.ai/research/hymath?langVersion=en\nRef Renderer https://aawangas.github.io/ref-renderer/\nKandinsky World Model 1.5 https://github.com/kandinskylab/kandinsky-wm-1.5\nTheta https://weightspacelabs.ai/theta/\nIdeogram 4.6 Dev https://ideogram.ai/models/4.6-dev/\nGeoStitch https://geostitch.github.io/\nClaude Duet https://claude.com/resources/articles/claude-duet-waitlist-lifted\nMuse Ember 1.1 https://dev.meta.ai/models/muse-ember\nSOV-Omni-1-Mini https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini\nCodeV https://codev-project.github.io/\nFLUX 3.1 Video https://bfl.ai/blog/flux-3-1-video\nGenerate, Track, Match https://generate-track-match.github.io/\n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu\n",
+      "yt_tags": [],
+      "content_type": "News Roundup",
+      "primary_topic": "AI News",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Google",
+          "Meta",
+          "Apple",
+          "Nvidia",
+          "Salesforce",
+          "GitHub",
+          "DeepMind",
+          "Hugging Face"
+        ],
+        "people": [],
+        "products": [
+          "Claude",
+          "Claude Code",
+          "Gemini",
+          "Cursor",
+          "Hugging Face",
+          "Make",
+          "Projects",
+          "Nano Banana"
+        ],
+        "models": [
+          "Gemini",
+          "Falcon",
+          "DeepSeek",
+          "CLIP",
+          "Flux"
+        ]
+      },
+      "concepts": [],
+      "summary": [
+        "3 Astra, HappyWan, Nano Banana 3, Vidu S3, ACE Music: AI NEWS\nAI never sleeps and this week has been absolutely insane"
+      ],
+      "transcript_chars": 39170,
+      "folder": "2026-12-13-gpt-63-astra-happywan-nano-banana-3-vidu-s3-ace-music-ai-news"
+    },
     {
       "title": "New FREE local \"Nanobanana\" is here. 4K + precise editing",
       "video_id": "UceVAUQfJmU",
