@@ -4,8 +4,8 @@ Index of 115 episodes across 88 topics.
 
 ## Topics
 
-- [Frameworks](frameworks.md) (112 episodes)
 - [Make](make.md) (112 episodes)
+- [Frameworks](frameworks.md) (112 episodes)
 - [Youtube](youtube.md) (100 episodes)
 - [Tutorials](tutorials.md) (95 episodes)
 - [Prompting](prompting.md) (90 episodes)
@@ -16,8 +16,8 @@ Index of 115 episodes across 88 topics.
 - [Claude](claude.md) (76 episodes)
 - [Google](google.md) (72 episodes)
 - [Nvidia](nvidia.md) (63 episodes)
-- [Hugging Face](hugging-face.md) (60 episodes)
 - [Ai Agents](ai-agents.md) (60 episodes)
+- [Hugging Face](hugging-face.md) (60 episodes)
 - [Opus](opus.md) (59 episodes)
 - [Ai Tools](ai-tools.md) (58 episodes)
 - [Openai](openai.md) (53 episodes)
@@ -68,8 +68,8 @@ Index of 115 episodes across 88 topics.
 - [Gpt 5](gpt-5.md) (4 episodes)
 - [Startups](startups.md) (3 episodes)
 - [Mistral](mistral.md) (3 episodes)
-- [Twitter](twitter.md) (2 episodes)
 - [N8N](n8n.md) (2 episodes)
+- [Twitter](twitter.md) (2 episodes)
 - [Salesforce](salesforce.md) (2 episodes)
 - [Canva](canva.md) (2 episodes)
 - [Stability Ai](stability-ai.md) (2 episodes)
@@ -89,8 +89,8 @@ Index of 115 episodes across 88 topics.
 - [Notion Ai](notion-ai.md) (1 episodes)
 - [Openai Api](openai-api.md) (1 episodes)
 - [Netflix](netflix.md) (1 episodes)
-- [Bolt](bolt.md) (1 episodes)
 - [O3](o3.md) (1 episodes)
+- [Bolt](bolt.md) (1 episodes)
 - [Aws](aws.md) (1 episodes)
 
 ## Search
