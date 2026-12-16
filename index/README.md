@@ -4,8 +4,8 @@ Index of 116 episodes across 88 topics.
 
 ## Topics
 
-- [Frameworks](frameworks.md) (113 episodes)
 - [Make](make.md) (113 episodes)
+- [Frameworks](frameworks.md) (113 episodes)
 - [Youtube](youtube.md) (101 episodes)
 - [Tutorials](tutorials.md) (96 episodes)
 - [Prompting](prompting.md) (91 episodes)
@@ -87,10 +87,10 @@ Index of 116 episodes across 88 topics.
 - [Lm Studio](lm-studio.md) (1 episodes)
 - [Ibm](ibm.md) (1 episodes)
 - [Notion Ai](notion-ai.md) (1 episodes)
-- [Netflix](netflix.md) (1 episodes)
 - [Openai Api](openai-api.md) (1 episodes)
-- [Bolt](bolt.md) (1 episodes)
+- [Netflix](netflix.md) (1 episodes)
 - [O3](o3.md) (1 episodes)
+- [Bolt](bolt.md) (1 episodes)
 - [Aws](aws.md) (1 episodes)
 
 ## Search
