@@ -1,7 +1,8 @@
 # Chatgpt
 
-Episodes discussing **Chatgpt** (25 episodes):
+Episodes discussing **Chatgpt** (26 episodes):
 
+- [GPT 6.3 Astra just mogged everyone](../episodes/2026-12-15-gpt-63-astra-just-mogged-everyone/transcript.md) (2026-12-15)
 - [New FREE local "Nanobanana" is here. 4K + precise editing](../episodes/2026-12-11-new-free-local-nanobanana-is-here-4k-precise-editing/transcript.md) (2026-12-11)
 - [New AI breakthrough changes everything (Plato’s Key)](../episodes/2026-12-02-new-ai-breakthrough-changes-everything-platos-key/transcript.md) (2026-12-02)
 - [New AI enzymes, 700+ math breakthroughs, AI for DNA mutations, room temp semiconductors: AI NEWS](../episodes/2026-10-11-new-ai-enzymes-700-math-breakthroughs-ai-for-dna-mutations-room-temp-semiconduct/transcript.md) (2026-10-11)

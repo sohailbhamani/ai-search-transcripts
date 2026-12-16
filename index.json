@@ -1,10 +1,60 @@
 {
-  "total_videos": 115,
+  "total_videos": 116,
   "date_range": {
-    "newest": "2026-12-13",
+    "newest": "2026-12-15",
     "oldest": "2025-12-28"
   },
   "videos": [
+    {
+      "title": "GPT 6.3 Astra just mogged everyone",
+      "video_id": "26Tp2ACyhsw",
+      "youtube_url": "https://www.youtube.com/watch?v=26Tp2ACyhsw",
+      "publish_date": "2026-12-15",
+      "duration": "27:46",
+      "duration_seconds": 1666,
+      "view_count": 214960,
+      "author": "AI Search",
+      "description": "OpenAI GPT 6.3 Astra full review. Thanks to our sponsor Higgsfield. Try it today https://higgsfield.ai/ab/didunl\n\nAlso see\nGemini 4 Neon review https://youtu.be/3FE-hBh1rsY\nClaude Fable 5.2 review https://youtu.be/S7lpCyZSdJQ\nGPT 6.2 Astra review https://youtu.be/rYsIpPP6QY4\nDeepseek review https://youtu.be/1Aqhg0FVm-w\n\n0:00 GPT 6.3 Astra intro\n0:55 Computer use test\n3:28 CAD test\n5:22 Circuit board test\n7:47 Audio transcription\n9:24 Extract notes video overlay\n10:55 Higgsfield\n12:16 3D modeling\n15:31 Animation test \n17:47 MOST IMPORTANT PART\n18:29 Identifying cancer\n19:05 New ideas\n21:14 Deep research\n22:40 GPT 6.3 Astra features\n24:06 Benchmarks\n\n#ai #aitools #agi #singularity #gpt #ainews\n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu\n",
+      "yt_tags": [],
+      "content_type": "Framework",
+      "primary_topic": "AI Strategy",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Box",
+          "X",
+          "YouTube"
+        ],
+        "people": [],
+        "products": [
+          "ChatGPT",
+          "Claude",
+          "Gemini",
+          "Make",
+          "MCP",
+          "Opus",
+          "Computer Use",
+          "Nano Banana"
+        ],
+        "models": [
+          "Gemini",
+          "DeepSeek",
+          "CLIP"
+        ]
+      },
+      "concepts": [],
+      "summary": [
+        "3 Astra just mogged everyone\nOpenAi just dropped their latest model, GPT-6"
+      ],
+      "transcript_chars": 26716,
+      "folder": "2026-12-15-gpt-63-astra-just-mogged-everyone"
+    },
     {
       "title": "GPT 6.3 Astra, HappyWan, Nano Banana 3, Vidu S3, ACE Music: AI NEWS",
       "video_id": "8lfNEwiC9z0",
