@@ -4,8 +4,8 @@ Index of 116 episodes across 88 topics.
 
 ## Topics
 
-- [Make](make.md) (113 episodes)
 - [Frameworks](frameworks.md) (113 episodes)
+- [Make](make.md) (113 episodes)
 - [Youtube](youtube.md) (101 episodes)
 - [Tutorials](tutorials.md) (96 episodes)
 - [Prompting](prompting.md) (91 episodes)
@@ -51,8 +51,8 @@ Index of 116 episodes across 88 topics.
 - [Whisper](whisper.md) (13 episodes)
 - [Slack](slack.md) (13 episodes)
 - [Deep Dives](deep-dives.md) (12 episodes)
-- [Runway](runway.md) (10 episodes)
 - [Sora](sora.md) (10 episodes)
+- [Runway](runway.md) (10 episodes)
 - [Stable Diffusion](stable-diffusion.md) (10 episodes)
 - [Operator](operator.md) (7 episodes)
 - [Atlas](atlas.md) (6 episodes)
@@ -77,8 +77,8 @@ Index of 116 episodes across 88 topics.
 - [Haiku](haiku.md) (2 episodes)
 - [Midjourney](midjourney.md) (2 episodes)
 - [Tesla](tesla.md) (1 episodes)
-- [Case Study](case-study.md) (1 episodes)
 - [Elevenlabs](elevenlabs.md) (1 episodes)
+- [Case Study](case-study.md) (1 episodes)
 - [Cohere](cohere.md) (1 episodes)
 - [Gpt 4](gpt-4.md) (1 episodes)
 - [Jan](jan.md) (1 episodes)
@@ -89,8 +89,8 @@ Index of 116 episodes across 88 topics.
 - [Notion Ai](notion-ai.md) (1 episodes)
 - [Openai Api](openai-api.md) (1 episodes)
 - [Netflix](netflix.md) (1 episodes)
-- [O3](o3.md) (1 episodes)
 - [Bolt](bolt.md) (1 episodes)
+- [O3](o3.md) (1 episodes)
 - [Aws](aws.md) (1 episodes)
 
 ## Search
