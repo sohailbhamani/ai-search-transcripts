@@ -1,7 +1,8 @@
 # Ai Tools
 
-Episodes discussing **Ai Tools** (59 episodes):
+Episodes discussing **Ai Tools** (60 episodes):
 
+- [Deepseek did it again!](../episodes/2026-12-18-deepseek-did-it-again/transcript.md) (2026-12-18)
 - [GPT 6.3 Astra just mogged everyone](../episodes/2026-12-15-gpt-63-astra-just-mogged-everyone/transcript.md) (2026-12-15)
 - [Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5.4: AI NEWS](../episodes/2026-11-29-quantum-gravity-gta-6-cracked-vp-vs-vnp-claude-gets-dumb-glm-54-ai-news/transcript.md) (2026-11-29)
 - [Google cracks recursive self improvement](../episodes/2026-11-27-google-cracks-recursive-self-improvement/transcript.md) (2026-11-27)

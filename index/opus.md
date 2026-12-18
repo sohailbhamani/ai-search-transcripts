@@ -1,7 +1,8 @@
 # Opus
 
-Episodes discussing **Opus** (60 episodes):
+Episodes discussing **Opus** (61 episodes):
 
+- [Deepseek did it again!](../episodes/2026-12-18-deepseek-did-it-again/transcript.md) (2026-12-18)
 - [GPT 6.3 Astra just mogged everyone](../episodes/2026-12-15-gpt-63-astra-just-mogged-everyone/transcript.md) (2026-12-15)
 - [New FREE local "Nanobanana" is here. 4K + precise editing](../episodes/2026-12-11-new-free-local-nanobanana-is-here-4k-precise-editing/transcript.md) (2026-12-11)
 - [Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5.4: AI NEWS](../episodes/2026-11-29-quantum-gravity-gta-6-cracked-vp-vs-vnp-claude-gets-dumb-glm-54-ai-news/transcript.md) (2026-11-29)

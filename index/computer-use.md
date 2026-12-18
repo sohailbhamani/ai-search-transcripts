@@ -1,7 +1,8 @@
 # Computer Use
 
-Episodes discussing **Computer Use** (21 episodes):
+Episodes discussing **Computer Use** (22 episodes):
 
+- [Deepseek did it again!](../episodes/2026-12-18-deepseek-did-it-again/transcript.md) (2026-12-18)
 - [GPT 6.3 Astra just mogged everyone](../episodes/2026-12-15-gpt-63-astra-just-mogged-everyone/transcript.md) (2026-12-15)
 - [Gemini 4 Neon is ON FIRE!](../episodes/2026-11-20-gemini-4-neon-is-on-fire/transcript.md) (2026-11-20)
 - [GPT 6.2 Astra is out!](../episodes/2026-11-19-gpt-62-astra-is-out/transcript.md) (2026-11-19)

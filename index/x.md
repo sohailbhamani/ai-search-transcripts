@@ -1,7 +1,8 @@
 # X
 
-Episodes discussing **X** (41 episodes):
+Episodes discussing **X** (42 episodes):
 
+- [Deepseek did it again!](../episodes/2026-12-18-deepseek-did-it-again/transcript.md) (2026-12-18)
 - [GPT 6.3 Astra just mogged everyone](../episodes/2026-12-15-gpt-63-astra-just-mogged-everyone/transcript.md) (2026-12-15)
 - [New FREE local "Nanobanana" is here. 4K + precise editing](../episodes/2026-12-11-new-free-local-nanobanana-is-here-4k-precise-editing/transcript.md) (2026-12-11)
 - [Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS](../episodes/2026-12-06-cryptography-crisis-exotic-spheres-minimax-m4-qwen4-35b-gemini-4-live-ai-news/transcript.md) (2026-12-06)

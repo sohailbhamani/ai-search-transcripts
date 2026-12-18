@@ -1,10 +1,63 @@
 {
-  "total_videos": 116,
+  "total_videos": 117,
   "date_range": {
-    "newest": "2026-12-15",
+    "newest": "2026-12-18",
     "oldest": "2025-12-28"
   },
   "videos": [
+    {
+      "title": "Deepseek did it again!",
+      "video_id": "1XM6xhu2R2I",
+      "youtube_url": "https://www.youtube.com/watch?v=1XM6xhu2R2I",
+      "publish_date": "2026-12-18",
+      "duration": "23:24",
+      "duration_seconds": 1404,
+      "view_count": 120707,
+      "author": "AI Search",
+      "description": "Deepseek V4.1 1214 full review. Best open AI model. Thanks to our sponsor CodeRabbit. Try it for free today: https://coderabbit.link/ai-search-001  \n\nDeepseek 1214 https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n\n0:00 Deepseek 1214 intro\n0:40 Graphic design\n1:44 Reverse engineer video\n2:41 Audio understanding\n4:52 Blender property VR\n6:25 CAD mechanical test\n8:18 PCB test\n9:49 CodeRabbit\n11:33 3D character modeling\n13:00 MOST IMPORTANT PART\n13:40 OMGGGGG\n14:35 Identifying tumors\n15:15 New ideas\n16:44 Deep research\n18:10 Total cost\n19:00 Deepseek 1214 specs\n20:24 Benchmarks\n\n#ai #ainews #aitools #llm #agi #singularity\n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu\n",
+      "yt_tags": [],
+      "content_type": "News Roundup",
+      "primary_topic": "Career",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "Amazon",
+          "Hugging Face",
+          "X",
+          "YouTube",
+          "Airbnb",
+          "Canva"
+        ],
+        "people": [],
+        "products": [
+          "Claude",
+          "Gemini",
+          "Whisper",
+          "Hugging Face",
+          "Make",
+          "Opus",
+          "Computer Use"
+        ],
+        "models": [
+          "Gemini",
+          "Qwen",
+          "DeepSeek",
+          "CLIP",
+          "Whisper"
+        ]
+      },
+      "concepts": [],
+      "summary": [
+        "They spend most of their time lurking beneath the surface, just quietly working away"
+      ],
+      "transcript_chars": 24845,
+      "folder": "2026-12-18-deepseek-did-it-again"
+    },
     {
       "title": "GPT 6.3 Astra just mogged everyone",
       "video_id": "26Tp2ACyhsw",
