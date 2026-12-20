@@ -1,7 +1,8 @@
 # Github
 
-Episodes discussing **Github** (76 episodes):
+Episodes discussing **Github** (77 episodes):
 
+- [Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS](../episodes/2026-12-20-skydive-realtime-waifus-gemini-helium-kling-45-seedance-26-lyria-4-new-math-ai-n/transcript.md) (2026-12-20)
 - [GPT 6.3 Astra, HappyWan, Nano Banana 3, Vidu S3, ACE Music: AI NEWS](../episodes/2026-12-13-gpt-63-astra-happywan-nano-banana-3-vidu-s3-ace-music-ai-news/transcript.md) (2026-12-13)
 - [Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS](../episodes/2026-12-06-cryptography-crisis-exotic-spheres-minimax-m4-qwen4-35b-gemini-4-live-ai-news/transcript.md) (2026-12-06)
 - [Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5.4: AI NEWS](../episodes/2026-11-29-quantum-gravity-gta-6-cracked-vp-vs-vnp-claude-gets-dumb-glm-54-ai-news/transcript.md) (2026-11-29)
