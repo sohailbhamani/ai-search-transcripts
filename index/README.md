@@ -4,8 +4,8 @@ Index of 118 episodes across 88 topics.
 
 ## Topics
 
-- [Frameworks](frameworks.md) (115 episodes)
 - [Make](make.md) (115 episodes)
+- [Frameworks](frameworks.md) (115 episodes)
 - [Youtube](youtube.md) (103 episodes)
 - [Tutorials](tutorials.md) (98 episodes)
 - [Prompting](prompting.md) (92 episodes)
@@ -18,8 +18,8 @@ Index of 118 episodes across 88 topics.
 - [Nvidia](nvidia.md) (63 episodes)
 - [Hugging Face](hugging-face.md) (62 episodes)
 - [Opus](opus.md) (62 episodes)
-- [Ai Agents](ai-agents.md) (61 episodes)
 - [Ai Tools](ai-tools.md) (61 episodes)
+- [Ai Agents](ai-agents.md) (61 episodes)
 - [Openai](openai.md) (55 episodes)
 - [Ai Strategy](ai-strategy.md) (52 episodes)
 - [Anthropic](anthropic.md) (52 episodes)
@@ -77,8 +77,8 @@ Index of 118 episodes across 88 topics.
 - [Haiku](haiku.md) (2 episodes)
 - [Midjourney](midjourney.md) (2 episodes)
 - [Tesla](tesla.md) (1 episodes)
-- [Case Study](case-study.md) (1 episodes)
 - [Elevenlabs](elevenlabs.md) (1 episodes)
+- [Case Study](case-study.md) (1 episodes)
 - [Cohere](cohere.md) (1 episodes)
 - [Gpt 4](gpt-4.md) (1 episodes)
 - [Jan](jan.md) (1 episodes)
