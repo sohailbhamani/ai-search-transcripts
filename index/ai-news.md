@@ -1,7 +1,8 @@
 # Ai News
 
-Episodes discussing **Ai News** (88 episodes):
+Episodes discussing **Ai News** (89 episodes):
 
+- [The insane progress of AI](../episodes/2026-12-25-the-insane-progress-of-ai/transcript.md) (2026-12-25)
 - [Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS](../episodes/2026-12-20-skydive-realtime-waifus-gemini-helium-kling-45-seedance-26-lyria-4-new-math-ai-n/transcript.md) (2026-12-20)
 - [GPT 6.3 Astra, HappyWan, Nano Banana 3, Vidu S3, ACE Music: AI NEWS](../episodes/2026-12-13-gpt-63-astra-happywan-nano-banana-3-vidu-s3-ace-music-ai-news/transcript.md) (2026-12-13)
 - [Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS](../episodes/2026-12-06-cryptography-crisis-exotic-spheres-minimax-m4-qwen4-35b-gemini-4-live-ai-news/transcript.md) (2026-12-06)

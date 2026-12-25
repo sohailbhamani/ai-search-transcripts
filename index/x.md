@@ -1,7 +1,8 @@
 # X
 
-Episodes discussing **X** (43 episodes):
+Episodes discussing **X** (44 episodes):
 
+- [The insane progress of AI](../episodes/2026-12-25-the-insane-progress-of-ai/transcript.md) (2026-12-25)
 - [Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS](../episodes/2026-12-20-skydive-realtime-waifus-gemini-helium-kling-45-seedance-26-lyria-4-new-math-ai-n/transcript.md) (2026-12-20)
 - [Deepseek did it again!](../episodes/2026-12-18-deepseek-did-it-again/transcript.md) (2026-12-18)
 - [GPT 6.3 Astra just mogged everyone](../episodes/2026-12-15-gpt-63-astra-just-mogged-everyone/transcript.md) (2026-12-15)

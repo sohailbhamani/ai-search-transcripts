@@ -1,7 +1,8 @@
 # Ai Strategy
 
-Episodes discussing **Ai Strategy** (52 episodes):
+Episodes discussing **Ai Strategy** (53 episodes):
 
+- [The insane progress of AI](../episodes/2026-12-25-the-insane-progress-of-ai/transcript.md) (2026-12-25)
 - [GPT 6.3 Astra just mogged everyone](../episodes/2026-12-15-gpt-63-astra-just-mogged-everyone/transcript.md) (2026-12-15)
 - [New FREE local "Nanobanana" is here. 4K + precise editing](../episodes/2026-12-11-new-free-local-nanobanana-is-here-4k-precise-editing/transcript.md) (2026-12-11)
 - [New AI breakthrough changes everything (Plato’s Key)](../episodes/2026-12-02-new-ai-breakthrough-changes-everything-platos-key/transcript.md) (2026-12-02)

@@ -1,7 +1,8 @@
 # Hugging Face
 
-Episodes discussing **Hugging Face** (62 episodes):
+Episodes discussing **Hugging Face** (63 episodes):
 
+- [The insane progress of AI](../episodes/2026-12-25-the-insane-progress-of-ai/transcript.md) (2026-12-25)
 - [Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS](../episodes/2026-12-20-skydive-realtime-waifus-gemini-helium-kling-45-seedance-26-lyria-4-new-math-ai-n/transcript.md) (2026-12-20)
 - [Deepseek did it again!](../episodes/2026-12-18-deepseek-did-it-again/transcript.md) (2026-12-18)
 - [GPT 6.3 Astra, HappyWan, Nano Banana 3, Vidu S3, ACE Music: AI NEWS](../episodes/2026-12-13-gpt-63-astra-happywan-nano-banana-3-vidu-s3-ace-music-ai-news/transcript.md) (2026-12-13)

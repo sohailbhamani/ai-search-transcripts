@@ -1,10 +1,69 @@
 {
-  "total_videos": 118,
+  "total_videos": 119,
   "date_range": {
-    "newest": "2026-12-20",
+    "newest": "2026-12-25",
     "oldest": "2025-12-28"
   },
   "videos": [
+    {
+      "title": "The insane progress of AI",
+      "video_id": "gnu19oapAd4",
+      "youtube_url": "https://www.youtube.com/watch?v=gnu19oapAd4",
+      "publish_date": "2026-12-25",
+      "duration": "26:59",
+      "duration_seconds": 1619,
+      "view_count": 115335,
+      "author": "AI Search",
+      "description": "The improvement of AI in 2026. Math and science breakthroughs, benchmarks destroyed, cyber hacks, & more. Thanks to our sponsor Higgsfield. Try it for free https://higgsfield.ai/ab/qzffao\n\n00:00 AI progress intro\n00:36 Video generation\n03:00 Interactive world models\n03:38 Image generation\n05:53 Math\n09:19 Science\n12:31 Higgsfield \n13:49 Robotics\n17:00 Coding and reverse engineering\n19:22 AI agents and computer use\n21:36 Saturated benchmarks \n23:38 Cybersecurity\n25:18 Cryptography\n26:09 Conclusion \n\n#ainews #ai #agi #singularity\n\nSee my X for more AI updates: https://x.com/aisearchio\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu\n",
+      "yt_tags": [],
+      "content_type": "Framework",
+      "primary_topic": "AI Strategy",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Google",
+          "Adobe",
+          "GitHub",
+          "Hugging Face",
+          "Cursor",
+          "X",
+          "YouTube",
+          "Arc"
+        ],
+        "people": [],
+        "products": [
+          "GPT-4",
+          "Gemini",
+          "Cursor",
+          "AutoGPT",
+          "BabyAGI",
+          "Hugging Face",
+          "Arc",
+          "Make",
+          "Opus",
+          "Computer Use"
+        ],
+        "models": [
+          "GPT-4",
+          "Gemini"
+        ]
+      },
+      "concepts": [
+        "Change how we use computers in the future"
+      ],
+      "summary": [
+        "# The insane progress of AI\nThis year in AI has been absolutely wild"
+      ],
+      "transcript_chars": 27906,
+      "folder": "2026-12-25-the-insane-progress-of-ai"
+    },
     {
       "title": "Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS",
       "video_id": "_mWaFIeaLiU",
