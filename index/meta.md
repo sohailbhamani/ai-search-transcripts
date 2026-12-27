@@ -1,7 +1,8 @@
 # Meta
 
-Episodes discussing **Meta** (36 episodes):
+Episodes discussing **Meta** (37 episodes):
 
+- [GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS](../episodes/2026-12-27-gpt-ada-opus-56-cancer-fraud-ai-weddings-anthropic-controversy-kimi-k32-ling-33/transcript.md) (2026-12-27)
 - [Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS](../episodes/2026-12-20-skydive-realtime-waifus-gemini-helium-kling-45-seedance-26-lyria-4-new-math-ai-n/transcript.md) (2026-12-20)
 - [GPT 6.3 Astra, HappyWan, Nano Banana 3, Vidu S3, ACE Music: AI NEWS](../episodes/2026-12-13-gpt-63-astra-happywan-nano-banana-3-vidu-s3-ace-music-ai-news/transcript.md) (2026-12-13)
 - [Gemini 4 Carbon, Alpha Genome 2, realtime voices, new TTS, ACE Music, Seedream 5.5: AI NEWS](../episodes/2026-11-15-gemini-4-carbon-alpha-genome-2-realtime-voices-new-tts-ace-music-seedream-55-ai/transcript.md) (2026-11-15)

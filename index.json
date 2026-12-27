@@ -1,10 +1,78 @@
 {
-  "total_videos": 119,
+  "total_videos": 120,
   "date_range": {
-    "newest": "2026-12-25",
+    "newest": "2026-12-27",
     "oldest": "2025-12-28"
   },
   "videos": [
+    {
+      "title": "GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS",
+      "video_id": "-XTJ6clj_GM",
+      "youtube_url": "https://www.youtube.com/watch?v=-XTJ6clj_GM",
+      "publish_date": "2026-12-27",
+      "duration": "32:54",
+      "duration_seconds": 1974,
+      "view_count": 118491,
+      "author": "AI Search",
+      "description": "HUGE AI NEWS: GPT Ada & Voyager, Opus 5.6, AI science audits, Anthropic patents, Muse network, & more. Thanks to our sponsor Luma. Try it today https://lumalabs.ai/aisearch-dec2\n\n00:00 AI news intro\n01:05 ActionMeshV2\n01:49 CoWTracker2\n02:45 HY-World 3\n03:31 Research audit\n05:45 StereoGraft\n06:38 GPT Ada\n10:29 OpenAI Sound\n11:53 GLM-5.4\n12:43 Luma\n14:13 Blind Skateboarder\n14:50 Yulong One\n15:34 Opus 5.6\n19:55 Claude Research Controversy\n21:02 Anthropic patents\n22:10 Mistral Discovery\n23:06 OpenAI EIM-1\n25:13 Martel\n25:57 Kimi K3.2 Flash\n27:08 Ling-3.3-Flash\n27:58 Muse Realtime Voice\n29:20 Muse Network\n29:59 Hy4.1-Flash\n30:52 PixRenderer\n31:53 FLUX Video Upscale V2\n\nActionMeshV2 https://actionmeshv2.rsabathier.com/\nCoWTracker2 https://facebookresearch.github.io/cowtracker2/\nHY-World 3 https://3d-models.hunyuan.tencent.com/world/\nAudit Science https://audit.science/\nStereoGraft https://www.ibendavid.com/stereograft/\nGPT-Ada & Voyager https://openai.com/index/voyager/\nOpenAI Sound https://deploymentsafety.openai.com/sound\nGLM-5.4 https://z.ai/blog/glm-5.4\nBlind Skateboarder https://aditya.bhatts.org/TheBlindSkateboarder/\nYulong One https://www.zjsckd.com/\nClaude Opus 5.6 https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\nClaude Scientific Research Controversy https://x.com/WUFang40615703/status/2136311263143874671\nClaude Patents https://www.anthropic.com/conjectures\nMistral Discovery https://mistral.ai/news/mistral-discovery/\nOpenAI EIM-1 https://openai.com/index/surprising-agent-behavior-in-eim1/\nMartel https://worldlabs.ai/blog/martel\nKimi K3.2 Flash https://www.kimi.ai/blog/kimi-k3-2-flash\nLing-3.3-Flash https://huggingface.co/inclusionAI/Ling-3.3-flash\nMuse Realtime Voice https://research.meta.ai/blog/muse-realtime-voice\nMuse Network https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/\nHy4.1-Flash https://huggingface.co/tencent/Hy4.1-flash\nPixRenderer https://enderfga.cn/PixRenderer/\nFLUX Video Upscale V2 https://flux.bfl.ai/studio/tools/video-upscale\n\n#ai #ainews #aitools #aivideo #agi #singularity \n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu\n",
+      "yt_tags": [],
+      "content_type": "News Roundup",
+      "primary_topic": "AI News",
+      "difficulty": "Intermediate",
+      "audience": [
+        "Engineers",
+        "Executives",
+        "Product Managers"
+      ],
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Meta",
+          "Nvidia",
+          "GitHub",
+          "Hugging Face",
+          "Mistral",
+          "X",
+          "YouTube"
+        ],
+        "people": [
+          "Jensen Huang",
+          "Elon Musk",
+          "Yann LeCun"
+        ],
+        "products": [
+          "ChatGPT",
+          "GPT-4",
+          "Claude",
+          "Gemini",
+          "Codex",
+          "Hugging Face",
+          "Make",
+          "Opus",
+          "Sonnet",
+          "Computer Use"
+        ],
+        "models": [
+          "GPT-4",
+          "Claude Opus",
+          "Gemini",
+          "Mistral",
+          "Qwen",
+          "DeepSeek",
+          "CLIP",
+          "Flux"
+        ]
+      },
+      "concepts": [
+        "You can change the lighting, move the sun, duplicate objects, or resize and reposition individual objects within the scene"
+      ],
+      "summary": [
+        "6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3"
+      ],
+      "transcript_chars": 31803,
+      "folder": "2026-12-27-gpt-ada-opus-56-cancer-fraud-ai-weddings-anthropic-controversy-kimi-k32-ling-33"
+    },
     {
       "title": "The insane progress of AI",
       "video_id": "gnu19oapAd4",

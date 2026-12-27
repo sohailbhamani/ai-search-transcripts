@@ -1,7 +1,8 @@
 # Prompting
 
-Episodes discussing **Prompting** (93 episodes):
+Episodes discussing **Prompting** (94 episodes):
 
+- [GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS](../episodes/2026-12-27-gpt-ada-opus-56-cancer-fraud-ai-weddings-anthropic-controversy-kimi-k32-ling-33/transcript.md) (2026-12-27)
 - [The insane progress of AI](../episodes/2026-12-25-the-insane-progress-of-ai/transcript.md) (2026-12-25)
 - [Deepseek did it again!](../episodes/2026-12-18-deepseek-did-it-again/transcript.md) (2026-12-18)
 - [GPT 6.3 Astra just mogged everyone](../episodes/2026-12-15-gpt-63-astra-just-mogged-everyone/transcript.md) (2026-12-15)

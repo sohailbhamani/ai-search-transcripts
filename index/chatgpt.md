@@ -1,7 +1,8 @@
 # Chatgpt
 
-Episodes discussing **Chatgpt** (27 episodes):
+Episodes discussing **Chatgpt** (28 episodes):
 
+- [GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS](../episodes/2026-12-27-gpt-ada-opus-56-cancer-fraud-ai-weddings-anthropic-controversy-kimi-k32-ling-33/transcript.md) (2026-12-27)
 - [Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS](../episodes/2026-12-20-skydive-realtime-waifus-gemini-helium-kling-45-seedance-26-lyria-4-new-math-ai-n/transcript.md) (2026-12-20)
 - [GPT 6.3 Astra just mogged everyone](../episodes/2026-12-15-gpt-63-astra-just-mogged-everyone/transcript.md) (2026-12-15)
 - [New FREE local "Nanobanana" is here. 4K + precise editing](../episodes/2026-12-11-new-free-local-nanobanana-is-here-4k-precise-editing/transcript.md) (2026-12-11)

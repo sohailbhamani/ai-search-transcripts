@@ -1,7 +1,8 @@
 # Sonnet
 
-Episodes discussing **Sonnet** (13 episodes):
+Episodes discussing **Sonnet** (14 episodes):
 
+- [GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS](../episodes/2026-12-27-gpt-ada-opus-56-cancer-fraud-ai-weddings-anthropic-controversy-kimi-k32-ling-33/transcript.md) (2026-12-27)
 - [GPT 6.2 Astra is out!](../episodes/2026-11-19-gpt-62-astra-is-out/transcript.md) (2026-11-19)
 - [Claude Fable 5.2 is a freak](../episodes/2026-11-11-claude-fable-52-is-a-freak/transcript.md) (2026-11-11)
 - [AI finally sleeps, Gemini 4 Carbon, ETH cracked, energy-based models, Anthropic IPO: AI NEWS](../episodes/2026-11-01-ai-finally-sleeps-gemini-4-carbon-eth-cracked-energy-based-models-anthropic-ipo/transcript.md) (2026-11-01)
