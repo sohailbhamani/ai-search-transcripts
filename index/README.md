@@ -4,8 +4,8 @@ Index of 120 episodes across 90 topics.
 
 ## Topics
 
-- [Frameworks](frameworks.md) (117 episodes)
 - [Make](make.md) (117 episodes)
+- [Frameworks](frameworks.md) (117 episodes)
 - [Youtube](youtube.md) (105 episodes)
 - [Tutorials](tutorials.md) (99 episodes)
 - [Prompting](prompting.md) (94 episodes)
@@ -15,8 +15,8 @@ Index of 120 episodes across 90 topics.
 - [Claude](claude.md) (80 episodes)
 - [Github](github.md) (79 episodes)
 - [Google](google.md) (75 episodes)
-- [Nvidia](nvidia.md) (64 episodes)
 - [Hugging Face](hugging-face.md) (64 episodes)
+- [Nvidia](nvidia.md) (64 episodes)
 - [Opus](opus.md) (64 episodes)
 - [Ai Tools](ai-tools.md) (62 episodes)
 - [Ai Agents](ai-agents.md) (62 episodes)
@@ -78,8 +78,8 @@ Index of 120 episodes across 90 topics.
 - [Haiku](haiku.md) (2 episodes)
 - [Midjourney](midjourney.md) (2 episodes)
 - [Tesla](tesla.md) (1 episodes)
-- [Elevenlabs](elevenlabs.md) (1 episodes)
 - [Case Study](case-study.md) (1 episodes)
+- [Elevenlabs](elevenlabs.md) (1 episodes)
 - [Cohere](cohere.md) (1 episodes)
 - [Jan](jan.md) (1 episodes)
 - [Lovable](lovable.md) (1 episodes)
@@ -92,8 +92,8 @@ Index of 120 episodes across 90 topics.
 - [Bolt](bolt.md) (1 episodes)
 - [O3](o3.md) (1 episodes)
 - [Aws](aws.md) (1 episodes)
-- [Babyagi](babyagi.md) (1 episodes)
 - [Autogpt](autogpt.md) (1 episodes)
+- [Babyagi](babyagi.md) (1 episodes)
 
 ## Search
 
