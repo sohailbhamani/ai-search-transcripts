@@ -4,8 +4,8 @@ Index of 120 episodes across 90 topics.
 
 ## Topics
 
-- [Make](make.md) (117 episodes)
 - [Frameworks](frameworks.md) (117 episodes)
+- [Make](make.md) (117 episodes)
 - [Youtube](youtube.md) (105 episodes)
 - [Tutorials](tutorials.md) (99 episodes)
 - [Prompting](prompting.md) (94 episodes)
@@ -15,11 +15,11 @@ Index of 120 episodes across 90 topics.
 - [Claude](claude.md) (80 episodes)
 - [Github](github.md) (79 episodes)
 - [Google](google.md) (75 episodes)
-- [Hugging Face](hugging-face.md) (64 episodes)
 - [Nvidia](nvidia.md) (64 episodes)
+- [Hugging Face](hugging-face.md) (64 episodes)
 - [Opus](opus.md) (64 episodes)
-- [Ai Agents](ai-agents.md) (62 episodes)
 - [Ai Tools](ai-tools.md) (62 episodes)
+- [Ai Agents](ai-agents.md) (62 episodes)
 - [Openai](openai.md) (57 episodes)
 - [Anthropic](anthropic.md) (54 episodes)
 - [Ai Strategy](ai-strategy.md) (53 episodes)
@@ -70,8 +70,8 @@ Index of 120 episodes across 90 topics.
 - [Startups](startups.md) (3 episodes)
 - [Gpt 4](gpt-4.md) (3 episodes)
 - [Canva](canva.md) (3 episodes)
-- [Twitter](twitter.md) (2 episodes)
 - [N8N](n8n.md) (2 episodes)
+- [Twitter](twitter.md) (2 episodes)
 - [Salesforce](salesforce.md) (2 episodes)
 - [Stability Ai](stability-ai.md) (2 episodes)
 - [Stripe](stripe.md) (2 episodes)
