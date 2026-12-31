@@ -4,8 +4,8 @@ Index of 120 episodes across 90 topics.
 
 ## Topics
 
-- [Frameworks](frameworks.md) (117 episodes)
 - [Make](make.md) (117 episodes)
+- [Frameworks](frameworks.md) (117 episodes)
 - [Youtube](youtube.md) (105 episodes)
 - [Tutorials](tutorials.md) (99 episodes)
 - [Prompting](prompting.md) (94 episodes)
@@ -51,8 +51,8 @@ Index of 120 episodes across 90 topics.
 - [Whisper](whisper.md) (14 episodes)
 - [Slack](slack.md) (13 episodes)
 - [Deep Dives](deep-dives.md) (12 episodes)
-- [Runway](runway.md) (10 episodes)
 - [Sora](sora.md) (10 episodes)
+- [Runway](runway.md) (10 episodes)
 - [Stable Diffusion](stable-diffusion.md) (10 episodes)
 - [Adobe](adobe.md) (8 episodes)
 - [Operator](operator.md) (7 episodes)
@@ -92,8 +92,8 @@ Index of 120 episodes across 90 topics.
 - [O3](o3.md) (1 episodes)
 - [Bolt](bolt.md) (1 episodes)
 - [Aws](aws.md) (1 episodes)
-- [Babyagi](babyagi.md) (1 episodes)
 - [Autogpt](autogpt.md) (1 episodes)
+- [Babyagi](babyagi.md) (1 episodes)
 
 ## Search
 
